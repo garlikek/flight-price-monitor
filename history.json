@@ -6,7 +6,7 @@
     "ret": "2026-12-25",
     "status": "qualified"
   },
-  "last_run": "2026-12-02T03:45:30+00:00",
+  "last_run": "2026-12-03T08:25:13+00:00",
   "last_price": 932,
   "runs": [
     {
@@ -131,7 +131,14 @@
       "out": "2026-12-13",
       "ret": "2026-12-26",
       "status": "unknown"
+    },
+    {
+      "ts": "2026-12-03T08:25:13+00:00",
+      "price": 932,
+      "out": "2026-12-13",
+      "ret": "2026-12-26",
+      "status": "qualified"
     }
   ],
-  "last_status": "unknown"
+  "last_status": "qualified"
 }
